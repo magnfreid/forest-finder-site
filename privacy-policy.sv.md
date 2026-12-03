@@ -27,7 +27,7 @@ Kameran används bara när du själv tar en bild av ett fynd.
 ## Tredje parter
 
 - Apple (kartor och platssökning, via MapKit). Apple får din IP-adress, information om vilket kartområde som efterfrågas och vad du söker efter, enligt Apples egen integritetspolicy.
-- Apple (köp av Forest Finder Pro, via App Store). Köpet hanteras helt av Apple. Utvecklaren får inga uppgifter som identifierar dig.
+- Apple (köp av fullversionen av Forest Finder, via App Store). Köpet hanteras helt av Apple. Utvecklaren får inga uppgifter som identifierar dig.
 - Inga andra tredjeparter, inga analys- eller annonsverktyg och inga externa SDK:er.
 
 ## Ingen spårning

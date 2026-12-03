@@ -27,7 +27,7 @@ The camera is used only when you take a photo of a finding yourself.
 ## Third parties
 
 - Apple (maps and place search, through MapKit). Apple receives your IP address, which map area is requested and what you search for, under Apple's own privacy policy.
-- Apple (purchase of Forest Finder Pro, through the App Store). The purchase is handled entirely by Apple. The developer receives nothing that identifies you.
+- Apple (purchase of the full version of Forest Finder, through the App Store). The purchase is handled entirely by Apple. The developer receives nothing that identifies you.
 - No other third parties, no analytics or advertising tools and no external SDKs.
 
 ## No tracking

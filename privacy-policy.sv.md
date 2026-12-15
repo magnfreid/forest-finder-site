@@ -12,17 +12,21 @@ Forest Finder av Magnus Freidenfelt, kontakt [forestfindersupport@proton.me](mai
 
 ## Vad som sparas
 
-Fynd (exakta koordinater, datum, typ, anteckningar), bilder på fynd (utan platsdata), egna typer och områden sparas på din enhet. Inställningar sparas på enheten. Om du tar bort appen tas allt detta bort från enheten.
+Fynd (exakta koordinater, datum, typ, anteckningar), bilder på fynd (utan platsdata), egna typer och områden sparas på din enhet. Inställningar sparas på enheten, liksom dina artval: vilka arter du har valt, deras färger och när du senast använde dem. Om du tar bort appen tas allt detta bort från enheten.
 
 ## iCloud
 
-Om iCloud är på för appen synkas fynd, bilder på fynd (utan platsdata), egna typer och områden mellan dina enheter via din privata iCloud-databas (CloudKit). Den är kopplad till ditt Apple-konto och ligger hos Apple. Utvecklaren har ingen åtkomst till den och ser aldrig dina uppgifter. Är iCloud avstängt stannar allt på enheten.
+Om iCloud är på för appen synkas fynd, bilder på fynd (utan platsdata), egna typer och områden mellan dina enheter via din privata iCloud-databas (CloudKit). Dina artval synkas via iClouds nyckelvärdeslagring. Båda är kopplade till ditt Apple-konto och ligger hos Apple. Utvecklaren har ingen åtkomst till dem och ser aldrig dina uppgifter. Är iCloud avstängt stannar allt på enheten.
 
 ## Platsdata
 
 Din position används bara på enheten och bara medan appen är öppen, för att visa var du är samt avstånd och riktning till en plats. Den används aldrig i bakgrunden och laddas inte upp. Det enda som lämnar enheten är koordinaterna för de fynd och områden du själv sparar, och de går bara till din egen iCloud.
 
 Kameran används bara när du själv tar en bild av ett fynd.
+
+## Mikrofon och diktering
+
+Mikrofonen används bara när du trycker på mikrofonen för att söka efter en plats med rösten. Det du säger görs om till text på enheten. Ljudet sparas inte och lämnar aldrig enheten. Texten används som din sökning och hanteras som en sökning du skriver (se Tredje parter).
 
 ## Tredje parter
 
@@ -44,7 +48,7 @@ Du har enligt GDPR rätt till tillgång, rättelse och radering av dina uppgifte
 
 ## Ändringar
 
-Senast uppdaterad: 2026-11-27
+Senast uppdaterad: 2026-12-15
 
 ---
 

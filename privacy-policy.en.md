@@ -12,17 +12,21 @@ Forest Finder by Magnus Freidenfelt, contact [forestfindersupport@proton.me](mai
 
 ## What is stored
 
-Findings (exact coordinates, date, type, notes), photos of findings (with location data removed), custom types and areas are stored on your device. Settings are stored on the device. Deleting the app removes all of it from the device.
+Findings (exact coordinates, date, type, notes), photos of findings (with location data removed), custom types and areas are stored on your device. Settings are stored on the device, and so are your species choices: which species you have picked, their colours and when you last used them. Deleting the app removes all of it from the device.
 
 ## iCloud
 
-If iCloud is on for the app, findings, photos of findings (with location data removed), custom types and areas sync between your devices through your private iCloud database (CloudKit). It is tied to your Apple Account and hosted by Apple. The developer has no access to it and never sees your data. With iCloud off, everything stays on the device.
+If iCloud is on for the app, findings, photos of findings (with location data removed), custom types and areas sync between your devices through your private iCloud database (CloudKit). Your species choices sync through iCloud's key-value storage. Both are tied to your Apple Account and hosted by Apple. The developer has no access to them and never sees your data. With iCloud off, everything stays on the device.
 
 ## Location
 
 Your position is used on the device only, and only while the app is open, to show where you are and the distance and direction to a spot. It is never used in the background and is not uploaded. The only thing that leaves the device is the coordinates of the findings and areas you choose to save, and these go only to your own iCloud.
 
 The camera is used only when you take a photo of a finding yourself.
+
+## Microphone and dictation
+
+The microphone is used only when you tap the microphone to search for a place by voice. Your speech is turned into text on the device. The sound is not saved and never leaves the device. The text is used as your search and is handled like a search you type (see Third parties).
 
 ## Third parties
 
@@ -44,7 +48,7 @@ Under the GDPR you have the right to access, rectify and erase your data, and to
 
 ## Changes
 
-Last updated: 2026-11-27
+Last updated: 2026-12-15
 
 ---
 
